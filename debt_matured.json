@@ -5470,5 +5470,14 @@
     "maturity_date": "2026-12-03",
     "rate": null,
     "source": "excel"
+  },
+  {
+    "id": "전력채|2019-12-04|2026-12-04|200000000000|r790",
+    "category": "전력채",
+    "amount": 200000000000,
+    "issuance_date": "2019-12-04",
+    "maturity_date": "2026-12-04",
+    "rate": null,
+    "source": "excel"
   }
 ]
