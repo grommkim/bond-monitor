@@ -5488,5 +5488,14 @@
     "maturity_date": "2026-12-10",
     "rate": null,
     "source": "excel"
+  },
+  {
+    "id": "중장기기업어음|2025-12-12|2026-12-11|100000000000|r792",
+    "category": "중장기기업어음",
+    "amount": 100000000000,
+    "issuance_date": "2025-12-12",
+    "maturity_date": "2026-12-11",
+    "rate": null,
+    "source": "excel"
   }
 ]
