@@ -5256,56 +5256,11 @@
     "source": "seibro"
   },
   {
-    "id": "단기사채|KRZS015761MS|seibro",
-    "category": "단기사채",
-    "amount": 40000000000,
-    "issuance_date": "2026-11-04",
-    "maturity_date": "2026-12-18",
-    "rate": null,
-    "source": "seibro"
-  },
-  {
-    "id": "단기사채|KRZS015761NE|seibro",
-    "category": "단기사채",
-    "amount": 60000000000,
-    "issuance_date": "2026-11-04",
-    "maturity_date": "2026-12-18",
-    "rate": null,
-    "source": "seibro"
-  },
-  {
     "id": "단기사채|KRZS015761MY|seibro",
     "category": "단기사채",
     "amount": 50000000000,
     "issuance_date": "2026-11-04",
     "maturity_date": "2026-12-21",
-    "rate": null,
-    "source": "seibro"
-  },
-  {
-    "id": "단기사채|KRZS015761MZ|seibro",
-    "category": "단기사채",
-    "amount": 60000000000,
-    "issuance_date": "2026-11-04",
-    "maturity_date": "2026-12-18",
-    "rate": null,
-    "source": "seibro"
-  },
-  {
-    "id": "단기사채|KRZS015761NA|seibro",
-    "category": "단기사채",
-    "amount": 50000000000,
-    "issuance_date": "2026-11-04",
-    "maturity_date": "2026-12-18",
-    "rate": null,
-    "source": "seibro"
-  },
-  {
-    "id": "단기사채|KRZS015761NB|seibro",
-    "category": "단기사채",
-    "amount": 100000000000,
-    "issuance_date": "2026-11-04",
-    "maturity_date": "2026-12-18",
     "rate": null,
     "source": "seibro"
   },
@@ -5328,15 +5283,6 @@
     "source": "seibro"
   },
   {
-    "id": "단기사채|KRZS015761MV|seibro",
-    "category": "단기사채",
-    "amount": 50000000000,
-    "issuance_date": "2026-11-04",
-    "maturity_date": "2026-12-18",
-    "rate": null,
-    "source": "seibro"
-  },
-  {
     "id": "단기사채|KRZS015761MT|seibro",
     "category": "단기사채",
     "amount": 100000000000,
@@ -5355,38 +5301,11 @@
     "source": "seibro"
   },
   {
-    "id": "단기사채|KRZS015761MX|seibro",
-    "category": "단기사채",
-    "amount": 60000000000,
-    "issuance_date": "2026-11-04",
-    "maturity_date": "2026-12-18",
-    "rate": null,
-    "source": "seibro"
-  },
-  {
     "id": "단기사채|KRZS015761NF|seibro",
     "category": "단기사채",
     "amount": 20000000000,
     "issuance_date": "2026-11-04",
     "maturity_date": "2026-12-21",
-    "rate": null,
-    "source": "seibro"
-  },
-  {
-    "id": "단기사채|KRZS015761NG|seibro",
-    "category": "단기사채",
-    "amount": 20000000000,
-    "issuance_date": "2026-11-04",
-    "maturity_date": "2026-12-18",
-    "rate": null,
-    "source": "seibro"
-  },
-  {
-    "id": "단기사채|KRZS015761NJ|seibro",
-    "category": "단기사채",
-    "amount": 50000000000,
-    "issuance_date": "2026-11-04",
-    "maturity_date": "2026-12-18",
     "rate": null,
     "source": "seibro"
   },
