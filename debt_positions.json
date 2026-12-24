@@ -5911,5 +5911,59 @@
     "maturity_date": "2027-01-28",
     "rate": null,
     "source": "seibro"
+  },
+  {
+    "id": "전력채|2026-12-23|2028-12-22|210000000000|kofia",
+    "category": "전력채",
+    "amount": 210000000000,
+    "issuance_date": "2026-12-23",
+    "maturity_date": "2028-12-22",
+    "rate": 3.81,
+    "source": "kofia"
+  },
+  {
+    "id": "전력채|2026-12-23|2029-12-21|160000000000|kofia",
+    "category": "전력채",
+    "amount": 160000000000,
+    "issuance_date": "2026-12-23",
+    "maturity_date": "2029-12-21",
+    "rate": 3.79,
+    "source": "kofia"
+  },
+  {
+    "id": "전력채|2026-12-23|2031-12-23|130000000000|kofia",
+    "category": "전력채",
+    "amount": 130000000000,
+    "issuance_date": "2026-12-23",
+    "maturity_date": "2031-12-23",
+    "rate": 3.86,
+    "source": "kofia"
+  },
+  {
+    "id": "전력채|2026-12-16|2028-12-15|90000000000|kofia",
+    "category": "전력채",
+    "amount": 90000000000,
+    "issuance_date": "2026-12-16",
+    "maturity_date": "2028-12-15",
+    "rate": 3.93,
+    "source": "kofia"
+  },
+  {
+    "id": "전력채|2026-12-16|2029-12-14|90000000000|kofia",
+    "category": "전력채",
+    "amount": 90000000000,
+    "issuance_date": "2026-12-16",
+    "maturity_date": "2029-12-14",
+    "rate": 3.89,
+    "source": "kofia"
+  },
+  {
+    "id": "전력채|2026-12-16|2031-12-16|180000000000|kofia",
+    "category": "전력채",
+    "amount": 180000000000,
+    "issuance_date": "2026-12-16",
+    "maturity_date": "2031-12-16",
+    "rate": 3.89,
+    "source": "kofia"
   }
 ]
