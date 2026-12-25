@@ -150,7 +150,7 @@ footer{text-align:center;padding:22px;font-size:.78rem;color:#94a3b8;line-height
     </div>
     <div style="text-align:center">
       <div style="font-size:.72rem;color:#92400e">전체 채권 내 비중</div>
-      <div style="font-size:1.3rem;font-weight:700;color:#f97316">0.0%</div>
+      <div style="font-size:1.3rem;font-weight:700;color:#f97316">–</div>
     </div>
   </div>
 </div>
@@ -178,19 +178,19 @@ footer{text-align:center;padding:22px;font-size:.78rem;color:#94a3b8;line-height
 <div style="margin-bottom:10px">
   <div style="display:flex;justify-content:space-between;font-size:.8rem;margin-bottom:3px">
     <span style="color:#475569">국채</span>
-    <span style="font-weight:600;color:#3b82f6">159.94조 <span style="font-weight:400;color:#94a3b8">(36%)</span></span>
+    <span style="font-weight:600;color:#3b82f6">0.00조 <span style="font-weight:400;color:#94a3b8">(0%)</span></span>
   </div>
   <div style="background:#e2e8f0;border-radius:4px;height:10px">
-    <div style="background:#3b82f6;width:36%;height:10px;border-radius:4px;transition:width .4s"></div>
+    <div style="background:#3b82f6;width:0%;height:10px;border-radius:4px;transition:width .4s"></div>
   </div>
 </div>
 <div style="margin-bottom:10px">
   <div style="display:flex;justify-content:space-between;font-size:.8rem;margin-bottom:3px">
     <span style="color:#475569">기타(금융채·회사채 등)</span>
-    <span style="font-weight:600;color:#94a3b8">281.44조 <span style="font-weight:400;color:#94a3b8">(63%)</span></span>
+    <span style="font-weight:600;color:#94a3b8">0.00조 <span style="font-weight:400;color:#94a3b8">(0%)</span></span>
   </div>
   <div style="background:#e2e8f0;border-radius:4px;height:10px">
-    <div style="background:#94a3b8;width:63%;height:10px;border-radius:4px;transition:width .4s"></div>
+    <div style="background:#94a3b8;width:0%;height:10px;border-radius:4px;transition:width .4s"></div>
   </div>
 </div></div>
 </div>
@@ -198,13 +198,13 @@ footer{text-align:center;padding:22px;font-size:.78rem;color:#94a3b8;line-height
 <script>
 (function(){
   var ctx=document.getElementById('statChart_2026').getContext('2d');
-  var totalLabel='441.38조';
+  var totalLabel='0.00조';
   new Chart(ctx,{
     type:'doughnut',
     data:{
       labels:['전력채','특수채(전력채외)','국채','기타'],
       datasets:[{
-        data:[0.0,0.0,159.94,281.44],
+        data:[0.0,0.0,0.0,0.0],
         backgroundColor:['#f97316','#a78bfa','#3b82f6','#cbd5e1'],
         borderWidth:2,borderColor:'#fff',
         hoverOffset:8
