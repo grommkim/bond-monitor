@@ -9,60 +9,6 @@
     "source": "excel"
   },
   {
-    "id": "기타|2006-12-26|2026-12-31|4958796699|r805",
-    "category": "기타",
-    "amount": 4958796699,
-    "issuance_date": "2006-12-26",
-    "maturity_date": "2026-12-31",
-    "rate": null,
-    "source": "excel"
-  },
-  {
-    "id": "기타|2007-12-27|2026-12-31|5795138672|r806",
-    "category": "기타",
-    "amount": 5795138672,
-    "issuance_date": "2007-12-27",
-    "maturity_date": "2026-12-31",
-    "rate": null,
-    "source": "excel"
-  },
-  {
-    "id": "기타|2007-12-27|2026-12-31|947714221|r807",
-    "category": "기타",
-    "amount": 947714221,
-    "issuance_date": "2007-12-27",
-    "maturity_date": "2026-12-31",
-    "rate": null,
-    "source": "excel"
-  },
-  {
-    "id": "기타|2008-12-29|2026-12-31|772547094|r808",
-    "category": "기타",
-    "amount": 772547094,
-    "issuance_date": "2008-12-29",
-    "maturity_date": "2026-12-31",
-    "rate": null,
-    "source": "excel"
-  },
-  {
-    "id": "기타|2008-12-29|2026-12-31|151056548|r809",
-    "category": "기타",
-    "amount": 151056548,
-    "issuance_date": "2008-12-29",
-    "maturity_date": "2026-12-31",
-    "rate": null,
-    "source": "excel"
-  },
-  {
-    "id": "기타|2008-12-29|2026-12-31|254251687|r810",
-    "category": "기타",
-    "amount": 254251687,
-    "issuance_date": "2008-12-29",
-    "maturity_date": "2026-12-31",
-    "rate": null,
-    "source": "excel"
-  },
-  {
     "id": "전력채|2022-01-04|2027-01-04|200000000000|r811",
     "category": "전력채",
     "amount": 200000000000,
