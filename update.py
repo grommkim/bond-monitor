@@ -2732,6 +2732,89 @@ def market_news_section_html(us_rates, analysis):
 </section>"""
 
 
+def kepco_yearend_2026_tab_html() -> str:
+    """재무처 주요통계 탭 HTML — '26 연간(연말) 주요 통계 (연결/별도) — 수치 업데이트 대기"""
+    # ── 수치 업데이트 영역 (여기만 수정) ────────────────────────────────
+    BASE_DATE = "2026.12.31."
+    DATA_READY = False   # True로 바꾸면 실제 수치 표시, False면 "집계 중" 표시
+
+    # 형식: (연결값, 연결_전년동기비%, 별도값, 별도_전년동기비%)
+    # 손익지표 (단위: 조원)
+    매출액        = ( 0.0, 0.0,   0.0, 0.0)
+    영업이익       = ( 0.0, 0.0,   0.0, 0.0)
+    순이익         = ( 0.0, 0.0,   0.0, 0.0)
+    영업이익률     = ( 0.0, 0.0,   0.0, 0.0)
+    이자비용       = ( 0.0, 0.0,   0.0, 0.0)
+    순이익률       = ( 0.0, 0.0,   0.0, 0.0)
+
+    # 재무지표 (단위: 조원)
+    총자산         = ( 0.0, 0.0,   0.0, 0.0)
+    총부채         = ( 0.0, 0.0,   0.0, 0.0)
+    자기자본       = ( 0.0, 0.0,   0.0, 0.0)
+    부채비율       = ( 0.0, 0.0,   0.0, 0.0)
+    이자보상배율   = ( 0.0, 0.0,   0.0, 0.0)
+    빈항목         = ( 0.0, 0.0,   0.0, 0.0)
+
+    # 차입금 현황 (별도 기준)
+    사채배수   = 0.0
+    사채잔액   = 0.0
+    차입금잔액 = 0.0
+    조달액     = 0.0
+    상환액     = 0.0
+    조달금리   = 0.0
+
+    # 연도별 추이 차트 데이터 (2022~2026 연간, 별도 기준)
+    CHART_YEARS = ["2022", "2023", "2024", "2025", "2026"]
+    CH_매출액     = [74.0,  86.9, 84.2, 79.8,  0.0]
+    CH_영업이익   = [-13.7, -31.4,  2.0,  1.4,  0.0]
+    CH_순이익     = [-24.4, -14.1,  3.8,  2.0,  0.0]
+    CH_이자비용   = [  1.4,   1.9,  2.1,  2.0,  0.0]
+    CH_사채차입금 = [ 95.2, 102.4,105.7,103.1,  0.0]
+    CH_조달금리   = [  3.92,  4.78, 4.82, 4.55,  0.0]
+    # ── 수치 업데이트 영역 끝 ────────────────────────────────────────────
+
+    # 집계 중일 때 overlay 표시
+    if not DATA_READY:
+        return f"""
+<div style="background:#f8fafc;min-height:400px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:60px 24px;text-align:center">
+  <div style="font-size:2.5rem">📋</div>
+  <div style="font-size:1.3rem;font-weight:800;color:#0f2a4a">2026년 연간 결산 집계 중</div>
+  <div style="font-size:.9rem;color:#64748b;max-width:400px;line-height:1.7">
+    2026년 12월 31일 기준 재무 데이터를 준비 중입니다.<br>
+    연말 차입금 내역이 확정되는 대로 업데이트됩니다.
+  </div>
+  <div style="background:#dbeafe;border-radius:12px;padding:12px 24px;font-size:.82rem;color:#1d4ed8;font-weight:600">
+    기준일: {BASE_DATE}
+  </div>
+</div>"""
+
+    def yoy_html(yoy, reverse=False):
+        if yoy == 0.0:
+            return '<span class="fs-yoy fs-yoy-flat">— %</span>'
+        pos_color = "green" if reverse else "red"
+        neg_color = "red" if reverse else "blue"
+        cls = f"fs-yoy fs-yoy-{pos_color if yoy > 0 else neg_color}"
+        arrow = "▲" if yoy > 0 else "▼"
+        return f'<span class="{cls}">{arrow} {abs(yoy):.1f}%</span>'
+
+    def kpi_card(label, val, yoy, unit="조", fmt=".1f", pct=False, reverse=False):
+        u = "%" if pct else unit
+        return f"""<div class="fs-card">
+  <div class="fs-card-label">{label}</div>
+  <div class="fs-card-val">{val:{fmt}}<span class="fs-card-unit">{u}</span></div>
+  <div class="fs-card-yoy">{yoy_html(yoy, reverse)}</div>
+</div>"""
+
+    def flow_kpi(label, val, unit="조", fmt=".1f", highlight=False):
+        cls = "fs-flow-card fs-flow-card-hl" if highlight else "fs-flow-card"
+        return f"""<div class="{cls}">
+  <div class="fs-flow-label">{label}</div>
+  <div class="fs-flow-val">{val:{fmt}}<span class="fs-flow-unit">{unit}</span></div>
+</div>"""
+
+    return f"<!-- 2026 연말 수치 업데이트 후 여기에 표시 -->"
+
+
 def kepco_stats_tab_html() -> str:
     """재무처 주요통계 탭 HTML — '26 상반기 주요 통계 (연결/별도)"""
     # ── 수치 업데이트 영역 (여기만 수정) ────────────────────────────────
@@ -3077,7 +3160,8 @@ footer{{text-align:center;padding:22px;font-size:.78rem;color:#94a3b8;line-heigh
 <div class="top-nav">
   <div class="tab-bar">
     <button class="tab-btn tab-active" id="tab-btn-1" onclick="switchTab(1)">📊 채권시장모니터링</button>
-    <button class="tab-btn" id="tab-btn-2" onclick="switchTab(2)">📋 재무처 주요통계</button>
+    <button class="tab-btn" id="tab-btn-2" onclick="switchTab(2)">📋 재무처 주요통계('26상)</button>
+    <button class="tab-btn" id="tab-btn-3" onclick="switchTab(3)">📋 재무처 주요통계('26연말)</button>
   </div>
   <div class="top-nav-meta">{today_str}</div>
 </div>
@@ -3134,6 +3218,9 @@ footer{{text-align:center;padding:22px;font-size:.78rem;color:#94a3b8;line-heigh
 <div id="tab-panel-2" style="display:none">
 {kepco_stats_tab_html()}
 </div>
+<div id="tab-panel-3" style="display:none">
+{kepco_yearend_2026_tab_html()}
+</div>
 <footer>
   데이터: <a href="https://www.kofiabond.or.kr" target="_blank">금융투자협회 KOFIA</a> ·
   평일 오전 9시·오후 3시 자동 업데이트 · 마지막 생성: {today_str}
@@ -3147,10 +3234,10 @@ const SPRD_MIN={sprd_min}, SPRD_MAX={sprd_max};
 const kepcoAmt = {kepco_amt_json};
 const ktbAmt   = {ktb_amt_json};
 function switchTab(n) {{
-  document.getElementById('tab-panel-1').style.display = n===1 ? '' : 'none';
-  document.getElementById('tab-panel-2').style.display = n===2 ? '' : 'none';
-  document.getElementById('tab-btn-1').className = 'tab-btn' + (n===1 ? ' tab-active' : '');
-  document.getElementById('tab-btn-2').className = 'tab-btn' + (n===2 ? ' tab-active' : '');
+  [1,2,3].forEach(i => {{
+    document.getElementById('tab-panel-'+i).style.display = n===i ? '' : 'none';
+    document.getElementById('tab-btn-'+i).className = 'tab-btn' + (n===i ? ' tab-active' : '');
+  }});
 }}
 
 let activeRange = 0;
